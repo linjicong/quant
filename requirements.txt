@@ -1,0 +1,7 @@
+akshare>=1.18,<2
+tushare>=1.4
+duckdb>=1.0
+python-dotenv>=1.0
+pandas>=2.0
+streamlit>=1.30
+plotly>=5.18
